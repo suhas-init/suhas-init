@@ -120,7 +120,7 @@
 
     <text x="16" y="273"><tspan class="key">Repos / ★  </tspan><tspan id="live-repos" class="val"><!-- LIVE_REPOS -->4 public repos  ·  0 stars  ·  2 followers<!-- /LIVE_REPOS --></tspan></text>
     <text x="16" y="297"><tspan class="key">Last Push  </tspan><tspan id="live-push" class="val"><!-- LIVE_PUSH -->Khara-Counterfeit-IC-Inspector (2026-10-11)<!-- /LIVE_PUSH --></tspan></text>
-    <text x="16" y="321"><tspan class="key">Top Stack  </tspan><tspan id="live-langs" class="val"><!-- LIVE_LANGS -->Kotlin · TypeScript · JavaScript<!-- /LIVE_LANGS --></tspan></text>
+    <text x="16" y="321"><tspan class="key">Top Stack  </tspan><tspan id="live-langs" class="val"><!-- LIVE_LANGS -->Python · Kotlin · TypeScript · JavaScript<!-- /LIVE_LANGS --></tspan></text>
     <text x="16" y="345"><tspan class="key">Updated    </tspan><tspan id="live-updated" class="dim"><!-- LIVE_UPDATED -->2026-12-11 15:11 UTC  (auto-synced)<!-- /LIVE_UPDATED --></tspan></text>
 
     <!-- Terminal Palette Blocks + Live Prompt -->
