@@ -97,7 +97,7 @@ Verified campus commerce platform featuring marketplace listings, AI-assisted se
 
 `Next.js` `TypeScript` `PostgreSQL` `Cloudinary`
 
-[Repository](https://github.com/suhas-init/nmit-nexus) 
+[Repository](https://github.com/suhas-init/nmit-nexus)
 · [Live deployment](https://nmit-nexus.vercel.app/)
 
 
