@@ -1,9 +1,13 @@
-name: Generate contribution snake
+name: Generate Contribution Snake
 
 on:
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - ".github/workflows/snake.yml"
 
 permissions:
   contents: write
@@ -12,14 +16,16 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate contribution graph
+      - name: Generate dark & light contribution snakes
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-dark
-      - name: Publish SVG to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publish SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist

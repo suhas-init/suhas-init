@@ -1,0 +1,39 @@
+name: Sync Live Profile Telemetry
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - "README.md"
+      - "scripts/update_telemetry.py"
+      - "assets/terminal-hero.svg"
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Run live telemetry sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/update_telemetry.py
+
+      - name: Commit updated SVG and activity feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/terminal-hero.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync live GitHub telemetry [skip ci]"
+            git push
+          fi
