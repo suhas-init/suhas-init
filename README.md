@@ -9,11 +9,11 @@
 
 <br /><br />
 
-<img src="assets/ui/profile-strip.svg" width="100%" alt="Linux experience, iQOO Hackathon top 24 and NMIT 2030" />
+<img src="assets/ui/profile-strip-7plus.svg" width="100%" alt="Linux experience, iQOO Hackathon top 24 and NMIT 2030" />
 
 </div>
 
-Linux-first systems builder interested in infrastructure, cybersecurity, networking and edge intelligence. I build software that remains useful under real-world constraints.
+Linux-first systems builder with **7+ years of hands-on Linux experience**. I work across system administration, containerization, networking, cybersecurity, cloud infrastructure and on-device AI. Most comfortable in the terminal, experimenting with local LLMs, GPU-accelerated workloads, resilient backends and security-focused architectures. Particularly interested in what happens beneath the abstraction layer.
 
 ## Technical Stack
 
