@@ -65,6 +65,17 @@ Linux-first systems builder with **7+ years of hands-on Linux experience**. I wo
 
 **Currently exploring:** Kubernetes, distributed systems and Linux internals.
 
+## `/dev/workbench`
+
+<img src="assets/ui/workbench.svg" width="100%" alt="Linux engineering workstation and technical interests" />
+
+### `/proc/experiments`
+
+- **Systems:** Linux internals, containers, networking and resource-constrained computing.
+- **Reliability:** Network degradation simulation with `tc netem`, resumable transport and fault-tolerant backends.
+- **Edge AI:** Local LLM inference, CUDA, model quantization and offline computer vision.
+- **Security:** CTFs, SHA-256 integrity verification and tamper-evident audit trails.
+
 ## Selected Builds
 
 <a href="https://github.com/suhas-init/Khara-Counterfeit-IC-Inspector">

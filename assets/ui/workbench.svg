@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290">
+  <title>Suhas — Engineering Workbench</title>
+
+  <rect width="840" height="290" rx="12" fill="#0b100e"/>
+  <rect x="1" y="1" width="838" height="288" rx="12" fill="none" stroke="#294537"/>
+  <path d="M0 37H840" stroke="#294537"/>
+
+  <circle cx="18" cy="18" r="4" fill="#ff6b6b"/>
+  <circle cx="32" cy="18" r="4" fill="#eab308"/>
+  <circle cx="46" cy="18" r="4" fill="#48e997"/>
+
+  <text x="420" y="23" text-anchor="middle" fill="#83978b" font-size="12" font-family="monospace">suhas@kali: ~/workbench</text>
+
+  <g font-family="monospace">
+    <text x="30" y="65" font-size="14" fill="#48e997">$ fastfetch</text>
+
+    <g font-size="14">
+      <text x="30" y="98" fill="#48e997">OS</text>
+      <text x="123" y="98" fill="#dce9e0">Kali GNU/Linux</text>
+
+      <text x="30" y="125" fill="#48e997">CPU</text>
+      <text x="123" y="125" fill="#dce9e0">Ryzen 7 5800H</text>
+
+      <text x="30" y="152" fill="#48e997">GPU</text>
+      <text x="123" y="152" fill="#dce9e0">GTX 1650 / 4GB</text>
+
+      <text x="30" y="179" fill="#48e997">RAM</text>
+      <text x="123" y="179" fill="#dce9e0">16GB</text>
+
+      <text x="30" y="206" fill="#48e997">Compute</text>
+      <text x="123" y="206" fill="#dce9e0">CUDA / Ollama</text>
+
+      <text x="30" y="233" fill="#48e997">Runtime</text>
+      <text x="123" y="233" fill="#dce9e0">Docker</text>
+    </g>
+
+    <path d="M405 59V247" stroke="#294537"/>
+
+    <text x="435" y="65" fill="#48e997" font-size="14">$ cat engineering.focus</text>
+
+    <g fill="#c1d0c7" font-size="13">
+      <text x="435" y="103">[01] Linux &amp; infrastructure</text>
+      <text x="435" y="132">[02] Network fault injection</text>
+      <text x="435" y="161">[03] Local model inference</text>
+      <text x="435" y="190">[04] Cryptographic integrity</text>
+      <text x="435" y="219">[05] CTFs &amp; security research</text>
+    </g>
+
+    <text x="30" y="269" fill="#48e997" font-size="13">$</text>
+    <rect x="44" y="258" width="8" height="14" fill="#48e997">
+      <animate attributeName="opacity" values="1;0;1" dur="1.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
