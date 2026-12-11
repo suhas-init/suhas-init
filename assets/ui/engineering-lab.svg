@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290">
+  <title>Engineering and Security Lab</title>
+
+  <rect width="840" height="290" rx="12" fill="#0b100e"/>
+  <rect x="1" y="1" width="838" height="288" rx="12" fill="none" stroke="#294537"/>
+  <path d="M0 37H840" stroke="#294537"/>
+
+  <circle cx="18" cy="18" r="4" fill="#ff6b6b"/>
+  <circle cx="32" cy="18" r="4" fill="#eab308"/>
+  <circle cx="46" cy="18" r="4" fill="#48e997"/>
+
+  <text x="420" y="23" text-anchor="middle" fill="#83978b" font-size="12" font-family="monospace">suhas@kali: ~/lab</text>
+
+  <g font-family="monospace">
+    <text x="28" y="66" font-size="14" fill="#48e997">$ cat /etc/engineering</text>
+
+    <g font-size="13">
+      <text x="28" y="100" fill="#48e997">systems</text>
+      <text x="140" y="100" fill="#dce9e0">Linux / containers</text>
+
+      <text x="28" y="130" fill="#48e997">network</text>
+      <text x="140" y="130" fill="#dce9e0">SSH / tc netem</text>
+
+      <text x="28" y="160" fill="#48e997">compute</text>
+      <text x="140" y="160" fill="#dce9e0">CUDA / local LLMs</text>
+
+      <text x="28" y="190" fill="#48e997">security</text>
+      <text x="140" y="190" fill="#dce9e0">CTFs / integrity</text>
+
+      <text x="28" y="220" fill="#48e997">design</text>
+      <text x="140" y="220" fill="#dce9e0">Offline / resilient</text>
+    </g>
+
+    <path d="M410 57V245" stroke="#294537"/>
+
+    <text x="440" y="66" font-size="14" fill="#48e997">$ cat security.log</text>
+
+    <text x="440" y="116" font-size="34" font-weight="bold" fill="#48e997">TOP 100</text>
+    <text x="442" y="140" font-size="12" fill="#b0c2b6">Global CTF finishes</text>
+    <text x="442" y="162" font-size="12" fill="#83978b">Across multiple competitions</text>
+
+    <path d="M440 181H800" stroke="#294537"/>
+
+    <text x="442" y="205" font-size="12" fill="#c1d0c7">Adversarial problem-solving</text>
+    <text x="442" y="227" font-size="12" fill="#c1d0c7">Security-minded engineering</text>
+
+    <text x="28" y="269" fill="#48e997" font-size="14">$</text>
+
+    <rect x="44" y="257" width="8" height="14" fill="#48e997">
+      <animate attributeName="opacity" values="1;0;1" dur="1.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

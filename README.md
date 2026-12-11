@@ -65,16 +65,11 @@ Linux-first systems builder with **7+ years of hands-on Linux experience**. I wo
 
 **Currently exploring:** Kubernetes, distributed systems and Linux internals.
 
-## `/dev/workbench`
+## \`/dev/lab\`
 
-<img src="assets/ui/workbench.svg" width="100%" alt="Linux engineering workstation and technical interests" />
+<img src="assets/ui/engineering-lab.svg" width="100%" alt="Engineering lab and top-100 global CTF finishes" />
 
-### `/proc/experiments`
-
-- **Systems:** Linux internals, containers, networking and resource-constrained computing.
-- **Reliability:** Network degradation simulation with `tc netem`, resumable transport and fault-tolerant backends.
-- **Edge AI:** Local LLM inference, CUDA, model quantization and offline computer vision.
-- **Security:** CTFs, SHA-256 integrity verification and tamper-evident audit trails.
+My technical interests extend beyond application development — Linux internals, network behaviour, containerized workloads, local model inference and adversarial problem-solving. I actively participate in CTFs and have secured multiple **top-100 global finishes**, applying the same security mindset to the systems I build.
 
 ## Selected Builds
 
