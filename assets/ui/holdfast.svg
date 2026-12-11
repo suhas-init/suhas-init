@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="840" height="128" viewBox="0 0 840 128">
+
+      <title>HOLDFAST — Disruption-tolerant data delivery</title>
+
+      <defs>
+        <linearGradient id="bg">
+          <stop stop-color="#0a100d"/>
+          <stop offset="1" stop-color="#122019"/>
+        </linearGradient>
+
+        <pattern id="grid" width="20" height="20"
+                 patternUnits="userSpaceOnUse">
+          <path d="M20 0H0V20" fill="none"
+                stroke="#ffffff" stroke-opacity=".035"/>
+        </pattern>
+      </defs>
+
+      <rect x="1" y="1" width="838" height="126"
+            rx="12" fill="url(#bg)" stroke="#294537"/>
+
+      <rect x="1" y="1" width="838" height="126"
+            rx="12" fill="url(#grid)"/>
+
+      <rect x="22" y="24" width="4" height="80"
+            rx="2" fill="#58baff"/>
+
+      <text x="39" y="27" fill="#58baff"
+            font-size="10" letter-spacing="2"
+            font-family="monospace">
+        02 / NETWORK SYSTEMS
+      </text>
+
+      <text x="38" y="65" fill="#edf6f0"
+            font-family="Arial,sans-serif"
+            font-size="30" font-weight="bold">
+        HOLDFAST
+      </text>
+
+      <text x="39" y="91" fill="#9cafaa"
+            font-size="13" font-family="Arial,sans-serif">
+        Disruption-tolerant data delivery
+      </text>
+
+      
+        <rect x="448" y="44" width="105" height="37"
+              rx="6" fill="#15221c" stroke="#58baff"
+              stroke-opacity=".55"/>
+        <text x="500.5" y="66" text-anchor="middle"
+              fill="#dce9e0" font-size="11"
+              font-family="monospace">PRIORITY</text>
+        
+            <path d="M553 62 H565"
+                  stroke="#58baff" stroke-width="1.5"/>
+            
+        <rect x="565" y="44" width="105" height="37"
+              rx="6" fill="#15221c" stroke="#58baff"
+              stroke-opacity=".55"/>
+        <text x="617.5" y="66" text-anchor="middle"
+              fill="#dce9e0" font-size="11"
+              font-family="monospace">TRANSFER</text>
+        
+            <path d="M670 62 H682"
+                  stroke="#58baff" stroke-width="1.5"/>
+            
+        <rect x="682" y="44" width="105" height="37"
+              rx="6" fill="#15221c" stroke="#58baff"
+              stroke-opacity=".55"/>
+        <text x="734.5" y="66" text-anchor="middle"
+              fill="#dce9e0" font-size="11"
+              font-family="monospace">RECEIPT</text>
+        
+
+      <circle cx="813" cy="18" r="3" fill="#58baff"/>
+
+      <path d="M448 99H794" stroke="#58baff"
+            stroke-opacity=".25"/>
+
+    </svg>

@@ -1,49 +1,117 @@
 <div align="center">
-  <img src="assets/hero.svg" alt="Suhas B Hiremath (@suhas-init) — Beyond the abstraction layer" width="100%" />
+
+<img src="assets/profile-hero.svg" width="100%" alt="Suhas B Hiremath — Beyond the abstraction layer." />
+
+<br />
+
+<a href="https://www.linkedin.com/in/suhas-hiremath-2600a541b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/suhas-init?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+
+<br /><br />
+
+<img src="assets/ui/profile-strip.svg" width="100%" alt="Linux experience, iQOO Hackathon top 24 and NMIT 2030" />
+
 </div>
 
-<br/>
+Linux-first systems builder interested in infrastructure, cybersecurity, networking and edge intelligence. I build software that remains useful under real-world constraints.
 
-Information Science &amp; Engineering undergraduate at **NMIT&#39;30** (Bengaluru), running **Linux** as a daily driver for ~6–7 years and building with **P4ck3tPir4t3s**. Focused on systems that stay verifiable and usable under real-world constraints — unreliable networks, offline edge hardware, and tight compute budgets.
+## Technical Stack
 
----
+<table>
+<tr>
+<td width="50%" align="center">
 
-### Selected Projects
+**Systems & Infrastructure**
 
-#### [Khara](https://github.com/suhas-init/Khara-Counterfeit-IC-Inspector)
-Offline counterfeit integrated circuit inspection on consumer smartphones. Pairs guided capture with multi-signal computer vision fusion (`YOLO11`, `MobileCLIP`, `MobileNetV2`, `OpenCV`) and `INT8` on-device inference, writing tamper-evident `SHA-256` hash-chained audit logs and automated PDF reports.
-*Shortlisted in the top 24 out of 19,000+ registrations at the iQOO Hackathon.*
+<img src="assets/ui/systems.svg" width="290" alt="Linux, Kali, Bash, Docker, Git and GitHub" />
 
-#### [HOLDFAST](https://github.com/suhas-init/HOLDFAST)
-Disruption-tolerant data delivery engine built for intermittent and degraded links. Combines adaptive priority scheduling, `TUS` resumable uploads, conservative goodput estimation, `SHA-256` integrity checks, and atomic delivery receipts across Dockerized `FastAPI` and `SQLite` services — stress-tested via Linux `tc netem` fault injection.
+<sub>Linux · Bash · Containers · Networking</sub>
 
-#### [NMIT Nexus](https://github.com/suhas-init/nmit-nexus) · [Live](https://nmit-nexus.vercel.app)
-Verified campus commerce platform for student buying, selling, borrowing, and renting. Built with `Next.js`, `TypeScript`, and `PostgreSQL`, incorporating student account verification, price intelligence, peer-to-peer calls, AI-assisted search, Cloudinary media handling, and Mailjet notifications.
+</td>
+<td width="50%" align="center">
 
----
+**Languages**
 
-### Technical Stack
+<img src="assets/ui/languages.svg" width="290" alt="Python, C, JavaScript, TypeScript, Kotlin and HTML" />
+
+<sub>Systems · Scripting · Application development</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+**Application Engineering**
+
+<img src="assets/ui/development.svg" width="290" alt="React, Next.js, Vite, FastAPI, PostgreSQL and SQLite" />
+
+<sub>Backend · APIs · Databases · Frontend</sub>
+
+</td>
+<td width="50%" align="center">
+
+**Cloud, AI & Embedded**
+
+<img src="assets/ui/compute.svg" width="290" alt="AWS, Google Cloud, Vercel, OpenCV, TensorFlow and Arduino" />
+
+<sub>Cloud · Edge inference · Embedded systems</sub>
+
+</td>
+</tr>
+</table>
+
+**Also working with:** `CUDA` `Ollama` `YOLO11` `MobileCLIP` `ESP32` `SSH` `Docker Compose` `INT8 inference`
+
+**Currently exploring:** Kubernetes, distributed systems and Linux internals.
+
+## Selected Builds
+
+<a href="https://github.com/suhas-init/Khara-Counterfeit-IC-Inspector">
+<img src="assets/ui/khara.svg" width="100%" alt="Khara — Capture, inference and audit" />
+</a>
+
+Offline smartphone-native counterfeit IC inspection using multi-signal computer vision, quantized edge inference and tamper-evident audit logging.
+
+`MobileNetV2` `MobileCLIP` `YOLO11` `OpenCV` `SHA-256`
+
+**iQOO Hackathon — Top 24 from 19,000+ registrations.**
+
+[Repository](https://github.com/suhas-init/Khara-Counterfeit-IC-Inspector)
+
+<br />
+
+<img src="assets/ui/holdfast.svg" width="100%" alt="HOLDFAST — Priority, transfer and receipt" />
+
+Resilient evidence delivery over unreliable networks through adaptive scheduling, resumable uploads and verified delivery receipts.
+
+`Python` `FastAPI` `Docker` `TUS` `SQLite` `tc netem`
+
+<br />
+
+<a href="https://github.com/suhas-init/nmit-nexus">
+<img src="assets/ui/nexus.svg" width="100%" alt="NMIT Nexus — Discover, connect and exchange" />
+</a>
+
+Verified campus commerce platform featuring marketplace listings, AI-assisted search, price intelligence and peer-to-peer communication.
+
+`Next.js` `TypeScript` `PostgreSQL` `Cloudinary`
+
+[Repository](https://github.com/suhas-init/nmit-nexus) 
+· [Live deployment](https://nmit-nexus.vercel.app/)
+
+
+## System Activity
 
 <div align="center">
-  <img src="assets/stack.svg" alt="Technical stack across Systems & Infrastructure, Security & Networking, AI & Edge Computing, and Languages & Development" width="100%" />
+<img src="https://raw.githubusercontent.com/suhas-init/suhas-init/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution animation" />
 </div>
 
----
 
-### Activity
+---
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suhas-init/suhas-init/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suhas-init/suhas-init/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/suhas-init/suhas-init/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution graph" width="100%" />
-  </picture>
+
+<sub>Beyond the abstraction layer.</sub>
+
 </div>
-
----
-
-<p align="center">
-  <a href="https://github.com/suhas-init">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://github.com/suhas-init?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-  <a href="https://nmit-nexus.vercel.app">NMIT Nexus</a>
-</p>

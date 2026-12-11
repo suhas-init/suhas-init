@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="840" height="105" viewBox="0 0 840 105">
+
+  <rect x="1" y="1" width="838" height="103"
+        rx="12" fill="#0d1612" stroke="#294537"/>
+
+  <path d="M280 20V85M560 20V85" stroke="#294537"/>
+
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="140" y="45" font-size="28"
+          font-weight="bold" fill="#4be79c">6–7 YEARS</text>
+    <text x="140" y="71" font-size="12"
+          fill="#a3b5aa">Linux experience</text>
+
+    <text x="420" y="45" font-size="28"
+          font-weight="bold" fill="#4be79c">TOP 24</text>
+    <text x="420" y="71" font-size="12"
+          fill="#a3b5aa">iQOO Hackathon · 19K+ registrations</text>
+
+    <text x="700" y="45" font-size="28"
+          font-weight="bold" fill="#4be79c">NMIT'30</text>
+    <text x="700" y="71" font-size="12"
+          fill="#a3b5aa">Information Science &amp; Engineering</text>
+  </g>
+</svg>
