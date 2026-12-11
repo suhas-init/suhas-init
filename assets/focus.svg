@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="184" viewBox="0 0 1280 184" role="img" aria-labelledby="title desc">
+  <title id="title">Systems, intelligence and security</title>
+  <desc id="desc">Three engineering interests: Linux and infrastructure, applied AI, and cybersecurity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#07130e"/><stop offset=".52" stop-color="#0b1b13"/><stop offset="1" stop-color="#07130e"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#3aff9b" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="184" rx="16" fill="url(#bg)" stroke="#1d6843" stroke-opacity=".8"/>
+  <rect width="1280" height="184" rx="16" fill="url(#grid)"/>
+  <path d="M426 22V162M853 22V162" stroke="#3aff9b" stroke-opacity=".2"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="34" y="38" fill="#48e994" font-family="monospace" font-size="12" letter-spacing="2">01 / SYSTEMS</text>
+    <text x="34" y="80" fill="#e8fff2" font-size="23" font-weight="700">Make systems reliable.</text>
+    <text x="34" y="112" fill="#9cb9aa" font-size="15">Linux · containers · networking</text>
+    <text x="34" y="136" fill="#9cb9aa" font-size="15">cloud · backend · automation</text>
+    <text x="461" y="38" fill="#48e994" font-family="monospace" font-size="12" letter-spacing="2">02 / INTELLIGENCE</text>
+    <text x="461" y="80" fill="#e8fff2" font-size="23" font-weight="700">Make models useful.</text>
+    <text x="461" y="112" fill="#9cb9aa" font-size="15">edge AI · computer vision</text>
+    <text x="461" y="136" fill="#9cb9aa" font-size="15">local inference · optimization</text>
+    <text x="888" y="38" fill="#48e994" font-family="monospace" font-size="12" letter-spacing="2">03 / SECURITY</text>
+    <text x="888" y="80" fill="#e8fff2" font-size="23" font-weight="700">Think adversarially.</text>
+    <text x="888" y="112" fill="#9cb9aa" font-size="15">CTFs · practical security</text>
+    <text x="888" y="136" fill="#9cb9aa" font-size="15">secure-by-design engineering</text>
+  </g>
+  <g fill="none" stroke="#38e98a" stroke-opacity=".26">
+    <path d="M34 160H390M461 160H817M888 160H1246"/>
+  </g>
+</svg>
